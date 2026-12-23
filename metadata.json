@@ -1,0 +1,6 @@
+{
+  "name": "Endless Paths",
+  "description": "Offline-first Xuanhuan cultivation text RPG with learn-by-doing progression, Dantian routines, 4-column tactical combat, cosmic tier ascension, and Samsara reincarnation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
